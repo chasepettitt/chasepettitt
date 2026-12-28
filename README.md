@@ -1,3 +1,5 @@
+![Chase.dev — Content design and front-end development](./github-banner.png)
+
 # Hi, I'm Chase 👋
 
 **Aspiring Content Designer & Front-End Developer**
