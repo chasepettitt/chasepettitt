@@ -2,6 +2,10 @@
 
 # Hi, I'm Chase 👋
 
+![Focus](https://img.shields.io/badge/Focus-Content%20Design-B59BFF?style=flat-square)
+![Development](https://img.shields.io/badge/Development-Front%20End-B59BFF?style=flat-square)
+![Design](https://img.shields.io/badge/Design-Figma-B59BFF?style=flat-square)
+
 I'm an aspiring content designer and front-end developer based in the UK.
 
 My background in public services has shaped my interest in making complex information easier to understand and digital services easier to use.
