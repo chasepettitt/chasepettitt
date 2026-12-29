@@ -32,6 +32,15 @@ I'm developing my skills in content design, accessibility and front-end developm
 - Accessible digital services
 - Evidence-based content design
 
+## Featured projects
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| [chase.dev](https://github.com/chasepettitt/chase-dev-portfolio) | Accessible portfolio, design systems and GitHub API integration | In progress |
+| [FOCUS — Camera Finder](https://github.com/chasepettitt/focus-camera-finder) | Plain language, guided decisions and accessible interfaces | In progress |
+
+I document my design decisions, research hypotheses and learning as projects develop. Planned features are not presented as completed work.
+
 ---
 
 *Learning, designing and building in public.*
