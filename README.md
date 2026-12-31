@@ -1,4 +1,4 @@
-![Chase.dev — Content design and front-end development](./github-banner.png)
+![Chase.dev - Content design and front-end development](./github-banner.png)
 
 # Hi, I'm Chase 👋
 
@@ -41,7 +41,7 @@ I'm developing my skills in content design, accessibility and front-end developm
 | Project | Focus | Status |
 | --- | --- | --- |
 | [chase.dev](https://github.com/chasepettitt/chase-dev-portfolio) | Accessible portfolio, design systems and GitHub API integration | In progress |
-| [FOCUS — Camera Finder](https://github.com/chasepettitt/focus-camera-finder) | Plain language, guided decisions and accessible interfaces | In progress |
+| [FOCUS - Camera Finder](https://github.com/chasepettitt/focus-camera-finder) | Plain language, guided decisions and accessible interfaces | In progress |
 
 I document my design decisions, research hypotheses and learning as projects develop. Planned features are not presented as completed work.
 
